@@ -1,0 +1,17 @@
+name: student_grade_manager
+description: >
+  A console-based Student Grade Manager built with Dart, demonstrating
+  dependency injection with Riverpod, layered Models, and
+  Services/Controllers.
+version: 1.0.0
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  riverpod: ^2.5.1
+
+dev_dependencies:
+  test: ^1.25.2
+  lints: ^4.0.0
